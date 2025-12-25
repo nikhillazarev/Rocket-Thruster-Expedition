@@ -1,0 +1,22 @@
+# Ignore compiled & packaged files
+*.jar
+*.class
+
+# IntelliJ / IDE files
+*.iml
+.idea/
+
+# Build output
+out/
+target/
+
+# Runtime & logs
+*.log
+hs_err_pid*
+
+# Bundled Java (DO NOT COMMIT)
+openjdk/
+
+# OS junk
+.DS_Store
+Thumbs.db
